@@ -100,13 +100,13 @@ class QuerySilentauthCaResponse extends Model {
      */
     public $merchantName;
 
-    // CA证书有效期开始时间
+    // CA证书有效期开始时间（yyyy-mm-dd）
     /**
      * @var string
      */
     public $startTime;
 
-    // CA证书有效期结束时间
+    // CA证书有效期结束时间（yyyy-mm-dd）
     /**
      * @var string
      */

@@ -116,25 +116,25 @@ class RecordquerySilentauthAuthResponse extends Model {
      */
     public $resultMsg;
 
-    // 组织机构名称
+    // 企业统一社会信用代码
     /**
      * @var string
      */
     public $merchantId;
 
-    // 组织机构证件类型（CRED_ORG_USCC统一社会信用代码/CRED_ORG_REGCODE工商注册号）
+    // 企业名称，须与工商登记一致
     /**
      * @var string
      */
     public $merchantName;
 
-    // 授权生效时间（yyyymmdd）
+    // 授权生效时间（yyyy-mm-dd）
     /**
      * @var string
      */
     public $startTime;
 
-    // 授权失效时间（yyyymmdd）
+    // 授权失效时间（yyyy-mm-dd）
     /**
      * @var string
      */
@@ -153,12 +153,14 @@ class RecordquerySilentauthAuthResponse extends Model {
     public $failReason;
 
     // 授权资料下载地址
+    // 授权类型为OFFLINE且状态=1时
     /**
      * @var string
      */
     public $fileUrl;
 
     // 授权流程签署链接，链接90天内有效
+    // 授权状态为ONLINE且status=1时
     /**
      * @var string
      */

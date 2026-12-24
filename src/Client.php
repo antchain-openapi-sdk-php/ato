@@ -953,7 +953,7 @@ class Client {
                     "req_msg_id" => UtilClient::getNonce(),
                     "access_key" => $this->_accessKeyId,
                     "base_sdk_version" => "TeaSDK-2.0",
-                    "sdk_version" => "1.20.65",
+                    "sdk_version" => "1.20.67",
                     "_prod_code" => "ATO",
                     "_prod_channel" => "undefined"
                 ];
@@ -2136,8 +2136,8 @@ class Client {
     }
 
     /**
-     * Description: e签宝经办人实名认证发起
-     * Summary: e签宝经办人实名认证发起
+     * Description: e签宝法人实名认证发起
+     * Summary: e签宝法人实名认证发起
      * @param InitSilentauthRealnameRequest $request
      * @return InitSilentauthRealnameResponse
      */
@@ -2148,8 +2148,8 @@ class Client {
     }
 
     /**
-     * Description: e签宝经办人实名认证发起
-     * Summary: e签宝经办人实名认证发起
+     * Description: e签宝法人实名认证发起
+     * Summary: e签宝法人实名认证发起
      * @param InitSilentauthRealnameRequest $request
      * @param string[] $headers
      * @param RuntimeOptions $runtime
@@ -2161,8 +2161,8 @@ class Client {
     }
 
     /**
-     * Description: e签宝经办人实名认证状态查询
-     * Summary: e签宝经办人实名认证状态查询
+     * Description: e签宝法人实名认证状态查询
+     * Summary: e签宝法人实名认证状态查询
      * @param QuerySilentauthRealnameRequest $request
      * @return QuerySilentauthRealnameResponse
      */
@@ -2173,8 +2173,8 @@ class Client {
     }
 
     /**
-     * Description: e签宝经办人实名认证状态查询
-     * Summary: e签宝经办人实名认证状态查询
+     * Description: e签宝法人实名认证状态查询
+     * Summary: e签宝法人实名认证状态查询
      * @param QuerySilentauthRealnameRequest $request
      * @param string[] $headers
      * @param RuntimeOptions $runtime

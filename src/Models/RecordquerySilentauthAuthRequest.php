@@ -81,25 +81,25 @@ class RecordquerySilentauthAuthRequest extends Model {
      */
     public $productInstanceId;
 
-    // 企业统一社会信用代码
+    // 企业统一社会信用代码（企业四要素）
     /**
      * @var string
      */
     public $merchantId;
 
-    // 企业名称，须与工商登记一致
+    // 企业名称，须与工商登记一致（企业四要素）
     /**
      * @var string
      */
     public $merchantName;
 
-    // 法定代表人姓名，RSA公钥加密传输
+    // 法定代表人姓名，RSA公钥加密传输（企业四要素）
     /**
      * @var string
      */
     public $merchantLegalName;
 
-    // 法定代表人证件号，RSA公钥加密传输
+    // 法定代表人证件号，RSA公钥加密传输（企业四要素）
     /**
      * @var string
      */

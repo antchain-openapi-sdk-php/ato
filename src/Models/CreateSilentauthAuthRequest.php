@@ -144,13 +144,13 @@ class CreateSilentauthAuthRequest extends Model {
      */
     public $returnUrl;
 
-    // 经办人实名认证流程ID，OFFLINE必填
+    // 法人实名认证流程ID，OFFLINE必填
     /**
      * @var string
      */
     public $userFlowId;
 
-    // 经办人手机号,如果创建的账号没有预留手机号的话,则必填,如果预留了,可不填
+    // 法人手机号 首次调用接口必传
     /**
      * @var string
      */
